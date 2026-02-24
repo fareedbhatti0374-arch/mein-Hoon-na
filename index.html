@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mein Hoon Na - Your Ultimate Information Portal</title>
+    <meta name="description"
+        content="Explore updates on News, World Info, Entertainment, Cricket, Sports, Islamic Knowledge, Science, and Math in English and Urdu.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-mode">
+    <div id="loader" class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <h1 class="logo" id="main-title">Mein Hoon<span>Na</span></h1>
+            <div class="nav-actions">
+                <div id="google_translate_element" class="translate-widget"></div>
+                <button id="theme-nav-btn" class="nav-icon-btn" title="Customize Theme">
+                    <i class="fas fa-palette"></i>
+                </button>
+                <button id="search-nav-btn" class="nav-icon-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Theme Selection Panel -->
+        <div id="theme-panel" class="theme-panel">
+            <h4>Select Theme</h4>
+            <div class="theme-options">
+                <div class="theme-opt" data-theme="default" style="background: #6366f1;"></div>
+                <div class="theme-opt" data-theme="emerald" style="background: #10b981;"></div>
+                <div class="theme-opt" data-theme="ruby" style="background: #e11d48;"></div>
+                <div class="theme-opt" data-theme="gold" style="background: #f59e0b;"></div>
+                <div class="theme-opt" data-theme="light" style="background: #ffffff; border: 1px solid #ccc;"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h2 id="hero-headline" class="animate-up">Expand Your Horizon</h2>
+            <p id="hero-subline" class="animate-up delay-1">Get the latest updates and tips across multiple categories
+                in your preferred language.</p>
+
+            <div class="search-container animate-up delay-2">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="main-search" placeholder="Search categories, updates, or tips...">
+                <button id="search-btn">Search</button>
+            </div>
+
+            <div class="hero-buttons animate-up delay-3">
+                <a href="#categories" class="btn-outline" id="explore-btn">Explore Now</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="blob-1"></div>
+            <div class="blob-2"></div>
+        </div>
+    </header>
+
+    <main id="categories" class="container">
+        <div class="section-title">
+            <h3 id="section-heading">Featured Categories</h3>
+            <div class="underline"></div>
+        </div>
+
+        <div class="grid" id="category-grid">
+            <!-- Categories will be injected here by JS -->
+        </div>
+    </main>
+
+    <section id="updates" class="container updates-section">
+        <div class="section-title">
+            <h3 id="updates-heading">Latest Updates & Tips</h3>
+            <div class="underline"></div>
+        </div>
+        <div id="updates-content" class="updates-grid">
+            <!-- Updates will be injected here by JS -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Knowledge Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top-btn">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- AI Chat Widget -->
+    <div id="ai-chat-widget" class="chat-widget">
+        <div id="chat-header" class="chat-header">
+            <div class="bot-info">
+                <div class="bot-status"></div>
+                <span>Mein Hoon Na AI</span>
+            </div>
+            <button id="close-chat"><i class="fas fa-times"></i></button>
+        </div>
+        <div id="chat-messages" class="chat-messages">
+            <div class="msg bot">Hello! I'm your Mein Hoon Na assistant. How can I help you today?</div>
+        </div>
+        <div class="chat-input-area">
+            <button id="voice-btn" class="voice-btn"><i class="fas fa-microphone"></i></button>
+            <input type="text" id="chat-input" placeholder="Ask me anything...">
+            <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <button id="chat-toggle-btn" class="chat-toggle-btn">
+        <i class="fas fa-robot"></i>
+        <span>AI Support</span>
+    </button>
+
+    <!-- Google Translate Script -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
